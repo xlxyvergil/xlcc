@@ -103,7 +103,7 @@ XLCC 的卡牌在变体 JSON 中声明槽组归属，例如普通卡用 `["xlvli
 | 必需 | XLVLib 0.5.1、TACZ 1.2.0+、TAA 1.4.10+；共享前置由 XLVLib 声明与打包 |
 | 可选 | JEI |
 
-把 `Xlvergil Combat Customization-2.0.2-1.20.1.jar`、`xlvlib-0.5.1-1.20.1.jar`、TACZ、TAA 放入 `mods/`（不需要 Curios API）。玩家只装 XLVLib 就能使用其通用卡牌能力；XLCC 自己的所有卡牌需要 TACZ 环境。
+把 `xlcc-2.0.5-1.20.1.jar`、`xlvlib-0.5.8-1.20.1.jar`、TACZ、TAA 放入 `mods/`（不需要 Curios API）。玩家只装 XLVLib 就能使用其通用卡牌能力；XLCC 自己的所有卡牌需要 TACZ 环境。
 
 ## 构建与发布
 
@@ -114,7 +114,7 @@ gradlew.bat build     # Windows
 ./gradlew build       # macOS / Linux
 ```
 
-产物为 `build/libs/Xlvergil Combat Customization-2.0.2-1.20.1.jar`（出货文件名前缀取自 `gradle.properties` 的 `mod_archive_name`，与 modid `xlcc` 解耦）。本地联调可用 `-PxlccLocalXlvlibJar=<official 映射 dev jar>`（或 `-PlocalXlvlibJar=...`）显式覆盖；普通构建不需要本地 XLVLib 工程。推送 `v2.0.2-1.20.1` 这类标签会运行 `.github/workflows/build.yml`，构建并发布 GitHub Release、CurseForge。更新说明来自 [CHANGELOG.md](CHANGELOG.md)。
+产物为 `build/libs/xlcc-2.0.5-1.20.1.jar`（出货文件名前缀取自 `gradle.properties` 的 `mod_archive_name`，当前与 modid `xlcc` 一致）。本地联调可用 `-PxlccLocalXlvlibJar=<official 映射 dev jar>`（或 `-PlocalXlvlibJar=...`）显式覆盖；普通构建不需要本地 XLVLib 工程。推送 `v2.0.2-1.20.1` 这类标签会运行 `.github/workflows/build.yml`，构建并发布 GitHub Release、CurseForge。更新说明来自 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 许可
 
