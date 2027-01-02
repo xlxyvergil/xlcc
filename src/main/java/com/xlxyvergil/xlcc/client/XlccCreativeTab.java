@@ -31,7 +31,7 @@ public final class XlccCreativeTab {
 
     public static final int ENTRY_COUNT = 126;
 
-    public static final ResourceLocation TAB_ID = ResourceLocation.fromNamespaceAndPath(Xlcc.MODID, "tacz_curio_tab");
+    public static final ResourceLocation TAB_ID = LibCreativeTabs.pageId(Xlcc.MODID, "tacz_curio_tab");
 
     public static final ResourceKey<CreativeModeTab> TAB_KEY =
             ResourceKey.create(Registries.CREATIVE_MODE_TAB, TAB_ID);
