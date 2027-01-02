@@ -60,6 +60,9 @@ public class Xlcc {
 
         // 状态效果；枪械事件在安装 TaCZ 时注册
         EffectsEntrypoint.register(modEventBus);
+
+        // 创造页：页的注册、页内排序与页间相邻均由 XLVLib 的 LibCreativeTabs 统一接管
+        com.xlxyvergil.xlcc.client.XlccCreativeTab.register();
         if (ModList.get().isLoaded("tacz")) {
             PrecisionEntrypoint.register();
             CannonadeHandler.register();
